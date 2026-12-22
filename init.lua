@@ -46,6 +46,7 @@ local function toggle_prompt_terminal()
   vim.cmd("startinsert")
 end
 
+-- Terminal toggles
 vim.keymap.set("n", "<leader>t", toggle_prompt_terminal, { desc = "Toggle bottom terminal line" })
 
 vim.keymap.set("t", "<C-h>", [[<C-\><C-n><C-w>h]], { desc = "Move to left split" })
